@@ -83,7 +83,7 @@ The company experienced a 17% customer churn rate, with 948 out of 5,630 custome
 
 ## 📊 Dashboard Preview
 
-](https://github.com/Tasleem-analytics/Customer-Churn-Analysis-Excel/blob/main/Customer_Churn_Analysis.png)
+(https://github.com/Tasleem-analytics/Customer-Churn-Analysis-Excel/blob/main/Customer_Churn_Analysis.png)
 
 ## 📚 Dataset Source
 
