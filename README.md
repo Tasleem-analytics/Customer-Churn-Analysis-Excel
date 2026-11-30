@@ -1,7 +1,6 @@
-# Customer-Churn-Analysis-Microsoft Excel
-E-commerce Customer Churn Analysis using Excel – Data Cleaning, PivotTables, and Interactive Dashboard
-
 # 📊 Customer Churn Analysis using Excel
+
+E-commerce Customer Churn Analysis using Excel – Data Cleaning, PivotTables, and Interactive Dashboard
 
 ## 📌 Project Overview
 This project focuses on analysing customer churn for an e-commerce company using Microsoft Excel.
